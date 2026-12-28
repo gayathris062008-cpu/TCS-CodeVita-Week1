@@ -20,3 +20,7 @@ Score: [4/5]
 
 ## Learning Outcome
 I learned the basics of Python programming and identified areas for improvement.
+## Week 1 Baseline Assessment
+Assessment Type: Python Practice
+Total Questions: 5
+Score: 5/5
